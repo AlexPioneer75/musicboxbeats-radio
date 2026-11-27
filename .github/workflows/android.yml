@@ -31,3 +31,10 @@ jobs:
           body: "Автоматическая сборка из ветки main. Установка: скачать APK на телефон и открыть."
           files: MusicBoxBeatsRadio.apk
           make_latest: true
+      - name: APK в ветку apk-build (для скачивания через git)
+        run: |
+          mkdir out && cp MusicBoxBeatsRadio.apk out/ && cd out
+          git init -q -b apk-build
+          git add MusicBoxBeatsRadio.apk
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "APK ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" apk-build

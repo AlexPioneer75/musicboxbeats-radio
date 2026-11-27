@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch: {}        # кнопка «Run workflow» для ручного запуска
+  push:
+    paths: ["feed/sl_parser.py", "feed/build_feed.py", ".github/workflows/feed.yml"]
 permissions:
   contents: write
 jobs:

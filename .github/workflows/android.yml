@@ -1,9 +1,12 @@
-# Собирает APK для Android. Готовый файл — во вкладке Actions → последний запуск → Artifacts.
+# Собирает APK и публикует его в Releases (тег apk-latest) — ссылка на скачивание постоянная:
+# https://github.com/AlexPioneer75/musicboxbeats-radio/releases/download/apk-latest/MusicBoxBeatsRadio.apk
 name: Сборка Android APK
 on:
   push:
-    paths: ["android/**"]
+    paths: ["android/**", ".github/workflows/android.yml"]
   workflow_dispatch: {}
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,7 +19,15 @@ jobs:
       - name: Сборка
         working-directory: android
         run: gradle assembleDebug --no-daemon
+      - name: Переименование
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk MusicBoxBeatsRadio.apk
       - uses: actions/upload-artifact@v4
+        with: { name: MusicBoxBeatsRadio-apk, path: MusicBoxBeatsRadio.apk }
+      - name: Публикация в Releases
+        uses: softprops/action-gh-release@v2
         with:
-          name: MusicBoxBeatsRadio-apk
-          path: android/app/build/outputs/apk/debug/*.apk
+          tag_name: apk-latest
+          name: "Android APK (последняя сборка)"
+          body: "Автоматическая сборка из ветки main. Установка: скачать APK на телефон и открыть."
+          files: MusicBoxBeatsRadio.apk
+          make_latest: true

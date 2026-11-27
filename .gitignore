@@ -1,0 +1,9 @@
+__pycache__/
+windows/build/
+windows/dist/
+windows/installer/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.spec

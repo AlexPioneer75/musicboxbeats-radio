@@ -1,0 +1,9 @@
+{
+  "stream_url": "https://myradio24.org/brillancia",
+  "status_url": "https://myradio24.com/users/brillancia/status.json",
+  "feed_url": "",
+  "store_id": 208881,
+  "status_interval_sec": 15,
+  "shop_refresh_min": 180,
+  "hide_demo": true
+}

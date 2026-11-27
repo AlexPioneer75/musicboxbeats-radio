@@ -6,6 +6,9 @@ set LOG=%~dp0build_log.txt
 set PY=py
 where py >nul 2>&1 || set PY=python
 echo === %date% %time% === > "%LOG%"
+REM Закрываем запущенную сборку, иначе Windows не даст перезаписать .exe
+taskkill /im MusicBoxBeatsRadio.exe /f >nul 2>&1
+timeout /t 2 /nobreak >nul
 echo Ставлю PyInstaller...
 %PY% -m pip install -r requirements.txt pyinstaller >> "%LOG%" 2>&1
 echo Собираю, 1-3 минуты...

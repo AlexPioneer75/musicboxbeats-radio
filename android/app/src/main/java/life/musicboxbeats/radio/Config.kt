@@ -6,7 +6,7 @@ object Config {
     const val STATUS_URL = "https://myradio24.com/users/brillancia/status.json"
 
     /** products.json с GitHub (см. README). Пусто — приложение само разбирает страницу магазина. */
-    const val FEED_URL = ""
+    const val FEED_URL = "https://raw.githubusercontent.com/AlexPioneer75/musicboxbeats-radio/main/feed/products.json"
 
     const val STORE_ID = 208881
     const val STORE_URL = "https://marketplace.secondlife.com/stores/$STORE_ID"

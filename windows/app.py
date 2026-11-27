@@ -49,7 +49,10 @@ def load_config() -> dict:
 
 
 def make_icon() -> QIcon:
-    """Иконка рисуется кодом, чтобы не таскать файлы. Заменить на .ico — см. README."""
+    """Иконка приложения: app.ico (золотая пластинка). Если файла нет — рисуем запасную."""
+    ico = APP_DIR / "app.ico"
+    if ico.exists():
+        return QIcon(str(ico))
     pm = QPixmap(64, 64)
     pm.fill(Qt.transparent)
     p = QPainter(pm)

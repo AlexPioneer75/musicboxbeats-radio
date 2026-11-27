@@ -16,6 +16,8 @@ OutputBaseFilename=MusicBoxBeatsRadio-Setup-{#AppVer}
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+SetupIconFile=app.ico
+UninstallDisplayIcon={app}\MusicBoxBeatsRadio.exe
 PrivilegesRequired=lowest
 ArchitecturesInstallIn64BitMode=x64compatible
 

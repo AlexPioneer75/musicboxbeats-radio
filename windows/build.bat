@@ -9,12 +9,12 @@ echo === %date% %time% === > "%LOG%"
 echo Ставлю PyInstaller...
 %PY% -m pip install -r requirements.txt pyinstaller >> "%LOG%" 2>&1
 echo Собираю, 1-3 минуты...
-%PY% -m PyInstaller --noconfirm --clean --windowed --name MusicBoxBeatsRadio ^
+%PY% -m PyInstaller --noconfirm --clean --windowed --name MusicBoxBeatsRadio --icon app.ico ^
   --paths ..\feed --hidden-import sl_parser ^
   --exclude-module PySide6.QtWebEngineCore --exclude-module PySide6.QtWebEngineWidgets ^
   --exclude-module PySide6.QtPdf --exclude-module PySide6.Qt3DCore --exclude-module PySide6.QtQuick ^
   --exclude-module PySide6.QtQml --exclude-module tkinter ^
-  --add-data "config.json;." app.py >> "%LOG%" 2>&1
+  --add-data "config.json;." --add-data "app.ico;." app.py >> "%LOG%" 2>&1
 echo PYINSTALLER EXIT %errorlevel% >> "%LOG%"
 copy /Y config.json dist\MusicBoxBeatsRadio\config.json >> "%LOG%" 2>&1
 echo BUILD DONE >> "%LOG%"

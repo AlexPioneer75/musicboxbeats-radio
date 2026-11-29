@@ -26,5 +26,14 @@ subprojects {
 }
 KTS
 
+# 5) Правила сжатия кода (R8). Без них релизная сборка удаляет базу данных
+#    WorkManager, которую использует реклама Google, и приложение падает при запуске.
+cat > android/app/proguard-rules.pro <<'PRO'
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+-keep class androidx.work.** { *; }
+-keep class androidx.room.** { *; }
+-dontwarn androidx.work.**
+PRO
+
 echo "AndroidManifest.xml готов:"
 cat "$M"

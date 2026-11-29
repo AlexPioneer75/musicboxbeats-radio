@@ -72,11 +72,20 @@ jobs:
             adb logcat -c
             adb shell monkey -p com.radiovkus.radio_vkus -c android.intent.category.LAUNCHER 1
             sleep 30
+            adb shell pidof com.radiovkus.radio_vkus || echo "ПРОЦЕСС НЕ ЗАПУЩЕН"
+            adb shell dumpsys activity activities | grep -E "ResumedActivity" || true
             adb exec-out screencap -p > screen.png
             adb logcat -d > logcat.txt || true
       - name: Ошибки из журнала
         if: always()
         run: grep -E "FATAL|AndroidRuntime|E flutter|Exception|radio_vkus" logcat.txt | tail -80 || true
+      - name: Результат проверки в ветку vkus-test
+        if: always()
+        run: |
+          mkdir out && cp screen.png logcat.txt out/ 2>/dev/null || true
+          cd out && git init -q -b vkus-test && git add . 
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "test ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" vkus-test
       - uses: actions/upload-artifact@v4
         if: always()
         with:

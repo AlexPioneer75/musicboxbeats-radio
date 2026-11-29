@@ -1,0 +1,44 @@
+name: radio_vkus
+description: "Радио Вкус — сборник радиостанций Израиля для русскоязычных слушателей."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Плеер: один движок для Android и Windows, понимает mp3, aac и HLS (m3u8)
+  media_kit: ^1.1.11
+  media_kit_libs_audio: ^1.0.5
+  # Избранное и выбранный язык
+  shared_preferences: ^2.3.2
+  # Загрузка списка станций с вашего сайта
+  http: ^1.2.2
+  # Открытие ссылок из рекламного баннера
+  url_launcher: ^6.3.0
+  # Реклама Google AdMob (работает только на Android)
+  google_mobile_ads: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Генерирует иконку приложения из assets/icon.png
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  windows:
+    generate: true
+    image_path: "assets/icon.png"
+    icon_size: 256

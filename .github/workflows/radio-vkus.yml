@@ -1,0 +1,78 @@
+# «Радио Вкус» (Flutter): собирает APK для Android и программу для Windows.
+# Готовые файлы — в Releases под тегом radio-vkus-latest (ссылки постоянные):
+#   https://github.com/AlexPioneer75/musicboxbeats-radio/releases/download/radio-vkus-latest/RadioVkus.apk
+#   https://github.com/AlexPioneer75/musicboxbeats-radio/releases/download/radio-vkus-latest/RadioVkus-Windows.zip
+name: Сборка Радио Вкус
+on:
+  push:
+    paths: ["radio-vkus/**", ".github/workflows/radio-vkus.yml"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: radio-vkus
+
+jobs:
+  android:
+    name: Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - name: Создать папку android
+        run: flutter create --platforms=android --org com.radiovkus --project-name radio_vkus .
+      - name: Разрешения, название, AdMob
+        run: bash tool/patch_android.sh
+      - run: flutter pub get
+      - name: Иконка
+        run: dart run flutter_launcher_icons
+      - name: Сборка APK
+        run: flutter build apk --release
+      - name: Переименование
+        run: cp build/app/outputs/flutter-apk/app-release.apk ../RadioVkus.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: RadioVkus-apk, path: RadioVkus.apk }
+      - name: Публикация в Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: radio-vkus-latest
+          name: "Радио Вкус (последняя сборка)"
+          body: "Автосборка «Радио Вкус»: APK для Android и ZIP для Windows."
+          files: RadioVkus.apk
+          make_latest: false
+
+  windows:
+    name: Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - name: Создать папку windows
+        run: flutter create --platforms=windows --org com.radiovkus --project-name radio_vkus .
+      - name: Название окна
+        shell: pwsh
+        run: |
+          $f = "windows/runner/main.cpp"
+          (Get-Content $f) -replace 'L"radio_vkus"', 'L"Radio Vkus"' | Set-Content $f
+      - run: flutter pub get
+      - name: Иконка
+        run: dart run flutter_launcher_icons
+      - name: Сборка Windows
+        run: flutter build windows --release
+      - name: Упаковка
+        shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath ../RadioVkus-Windows.zip
+      - uses: actions/upload-artifact@v4
+        with: { name: RadioVkus-windows, path: RadioVkus-Windows.zip }
+      - name: Публикация в Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: radio-vkus-latest
+          name: "Радио Вкус (последняя сборка)"
+          files: RadioVkus-Windows.zip
+          make_latest: false

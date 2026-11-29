@@ -1,0 +1,355 @@
+{
+ "_comment": "Список станций и реклама для приложения «Радио Вкус». Этот же файл можно положить на сайт (адрес в lib/config.dart) — приложение подхватит изменения без обновления.",
+ "featured": {
+  "id": "vkus",
+  "name": "Радио Вкус",
+  "category": "own",
+  "stream": "https://myradio24.org/brillancia"
+ },
+ "stations": [
+  {
+   "id": "kan_reka",
+   "name": "Кан РЕКА",
+   "category": "ru",
+   "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3",
+   "backup": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_reka/live.livx/playlist.m3u8?renditions"
+  },
+  {
+   "id": "best1064",
+   "name": "Лучшее радио 106.4FM",
+   "category": "ru",
+   "stream": "https://cdna.streamgates.net/TheBest/live/icecast.audio",
+   "backup": "https://cdna.streamgates.net/TheBest/live/playlist.m3u8",
+   "note": "Север Израиля, Бейт-Кешет; сайт radio1064.co.il"
+  },
+  {
+   "id": "pervoe",
+   "name": "Первое радио 89.1FM",
+   "category": "ru",
+   "stream": "https://cdn.cybercdn.live/Pervoia/Audio/icecast.audio",
+   "note": "Иерусалим, группа Радиус (как 100fm и 91FM)"
+  },
+  {
+   "id": "star33",
+   "name": "Star 33",
+   "category": "ru",
+   "stream": "https://online.star33radio.com:1115/stream"
+  },
+  {
+   "id": "galgalatz",
+   "name": "Галгалац",
+   "category": "hits",
+   "stream": "https://glzwizzlv.bynetcdn.com/glglz_mp3"
+  },
+  {
+   "id": "eco99",
+   "name": "eco99fm",
+   "category": "hits",
+   "stream": "https://eco-live.mediacast.co.il/99fm_aac"
+  },
+  {
+   "id": "fm103",
+   "name": "103fm",
+   "category": "news",
+   "stream": "https://cdn.cybercdn.live/103FM/Live/icecast.audio"
+  },
+  {
+   "id": "radius100",
+   "name": "Радиус 100fm",
+   "category": "hits",
+   "stream": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio"
+  },
+  {
+   "id": "kan_bet",
+   "name": "Кан Бет",
+   "category": "news",
+   "stream": "https://28563.live.streamtheworld.com/KAN_BET.mp3"
+  },
+  {
+   "id": "kan_gimel",
+   "name": "Кан Гимель",
+   "category": "hits",
+   "stream": "https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3"
+  },
+  {
+   "id": "kan_88",
+   "name": "Кан 88",
+   "category": "hits",
+   "stream": "https://27943.live.streamtheworld.com/KAN_88.mp3"
+  },
+  {
+   "id": "nostalgia963",
+   "name": "Радиус Ностальгия 96.3",
+   "category": "nostalgia",
+   "stream": "https://cdna.streamgates.net/radios-audio/Nostalgia_963fm/icecast.audio"
+  },
+  {
+   "id": "up2dance",
+   "name": "Up2Dance",
+   "category": "electronic",
+   "stream": "https://icecast.live/up2dance"
+  },
+  {
+   "id": "fm100_club",
+   "name": "100fm Club",
+   "category": "electronic",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Club/icecast.audio"
+  },
+  {
+   "id": "kzradio",
+   "name": "KZradio",
+   "category": "electronic",
+   "stream": "https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio"
+  },
+  {
+   "id": "fm100_chill",
+   "name": "100fm Chillout",
+   "category": "relax",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Chillout/icecast.audio"
+  },
+  {
+   "id": "fm100_relax",
+   "name": "100fm Relax",
+   "category": "relax",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Relax/icecast.audio"
+  },
+  {
+   "id": "kan_music",
+   "name": "Кан Коль ха-Музика",
+   "category": "classic_jazz",
+   "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3"
+  },
+  {
+   "id": "fm100_jazz",
+   "name": "100fm Jazz",
+   "category": "classic_jazz",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Jazz/icecast.audio"
+  },
+  {
+   "id": "glz",
+   "name": "Галей ЦАХАЛ",
+   "category": "news",
+   "stream": "https://glzwizzlv.bynetcdn.com/glz_mp3"
+  },
+  {
+   "id": "kan_tarbut",
+   "name": "Кан Тарбут",
+   "category": "news",
+   "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3"
+  },
+  {
+   "id": "fm102",
+   "name": "Радио Тель-Авив 102FM",
+   "category": "hits",
+   "stream": "https://102.livecdn.biz/102fm_aac"
+  },
+  {
+   "id": "fm94",
+   "name": "94fm Галей Исраэль",
+   "category": "regional",
+   "stream": "https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio"
+  },
+  {
+   "id": "haifa",
+   "name": "Радио Хайфа",
+   "category": "regional",
+   "stream": "https://1075.livecdn.biz/radiohaifa"
+  },
+  {
+   "id": "kol_rega",
+   "name": "Коль Рега (север)",
+   "category": "regional",
+   "stream": "https://cdn.cybercdn.live/Kol_Rega/Live_Audio/icecast.audio"
+  },
+  {
+   "id": "fm101_jer",
+   "name": "101fm Радио Иерусалим",
+   "category": "regional",
+   "stream": "https://radio.streamgates.net/stream/101fm"
+  },
+  {
+   "id": "fm1045",
+   "name": "104.5fm",
+   "category": "regional",
+   "stream": "https://radio.streamgates.net/stream/1045fm"
+  },
+  {
+   "id": "darom",
+   "name": "Радио Даром 97fm (юг)",
+   "category": "regional",
+   "stream": "https://cdn.cybercdn.live/Darom_97FM/Live/icecast.audio"
+  },
+  {
+   "id": "fm90",
+   "name": "Радио 90FM",
+   "category": "regional",
+   "stream": "https://cdn.cybercdn.live/Emtza_Haderech/Live_Audio/icecast.audio"
+  },
+  {
+   "id": "fm91",
+   "name": "91FM Лев ха-Медина",
+   "category": "regional",
+   "stream": "https://cdn.cybercdn.live/Lev_Hamedina/Audio/icecast.audio"
+  },
+  {
+   "id": "khz",
+   "name": "Коль ха-Цафон",
+   "category": "regional",
+   "stream": "https://live.ecast.co.il/stream/khz"
+  },
+  {
+   "id": "nahariya",
+   "name": "Радио Нагария",
+   "category": "regional",
+   "stream": "https://cast.radionahariya.com:8443/main.mp3"
+  },
+  {
+   "id": "glglz_rock",
+   "name": "Галгалац Рок",
+   "category": "rock",
+   "stream": "https://glzwizzlv.bynetcdn.com/glglz_rock_mp3"
+  },
+  {
+   "id": "glglz_decades",
+   "name": "Галгалац Десятилетия",
+   "category": "nostalgia",
+   "stream": "https://glzwizzlv.bynetcdn.com/glglz_alt_mp3"
+  },
+  {
+   "id": "glglz_relax",
+   "name": "Галгалац Спокойный (выходные)",
+   "category": "relax",
+   "stream": "https://glzwizzlv.bynetcdn.com/glglz_sofshavua_mp3"
+  },
+  {
+   "id": "ze_rock",
+   "name": "Ze Rock Radio",
+   "category": "rock",
+   "stream": "https://rocky.kupernet.com/stream"
+  },
+  {
+   "id": "sahar",
+   "name": "Радио Сахар",
+   "category": "rock",
+   "stream": "https://live.ecast.co.il/stream/sahar/stream"
+  },
+  {
+   "id": "ivri6",
+   "name": "Иври 6 (израильская музыка)",
+   "category": "nostalgia",
+   "stream": "https://streaming.radio.co/sa06221901/listen"
+  },
+  {
+   "id": "love_soft",
+   "name": "Radio Love Soft",
+   "category": "relax",
+   "stream": "https://liveradio.co.il:9000/stream"
+  },
+  {
+   "id": "rak_musica",
+   "name": "Rak Musica",
+   "category": "hits",
+   "stream": "https://play.radioking.io/rak-musica/670240"
+  },
+  {
+   "id": "imsostablee",
+   "name": "Imsostablee Radio",
+   "category": "electronic",
+   "stream": "https://c44.radioboss.fm:8178/stream"
+  },
+  {
+   "id": "kavkaz",
+   "name": "Душа Кавказа",
+   "category": "ru",
+   "stream": "https://www.kavkazportal.com/live"
+  },
+  {
+   "id": "fm100_hits",
+   "name": "100fm Hits",
+   "category": "hits",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Hits/icecast.audio"
+  },
+  {
+   "id": "fm100_top40",
+   "name": "100fm Top 40",
+   "category": "hits",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Top40/icecast.audio"
+  },
+  {
+   "id": "fm100_80s",
+   "name": "100fm 80-е",
+   "category": "nostalgia",
+   "stream": "https://gb25.streamgates.net/radios-audio/10080s/icecast.audio"
+  },
+  {
+   "id": "fm100_90s",
+   "name": "100fm 90-е",
+   "category": "nostalgia",
+   "stream": "https://gb25.streamgates.net/radios-audio/10090s/icecast.audio"
+  },
+  {
+   "id": "fm100_retro",
+   "name": "100fm Ретро",
+   "category": "nostalgia",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Retro/icecast.audio"
+  },
+  {
+   "id": "fm100_oldies",
+   "name": "100fm Oldies",
+   "category": "nostalgia",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Oldies/icecast.audio"
+  },
+  {
+   "id": "fm100_legends",
+   "name": "100fm Легенды",
+   "category": "nostalgia",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Legends/icecast.audio"
+  },
+  {
+   "id": "fm100_rock",
+   "name": "100fm Rock",
+   "category": "rock",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Rock/icecast.audio"
+  },
+  {
+   "id": "fm100_classicrock",
+   "name": "100fm Classic Rock",
+   "category": "rock",
+   "stream": "https://gb25.streamgates.net/radios-audio/100ClassicRock/icecast.audio"
+  },
+  {
+   "id": "fm100_love",
+   "name": "100fm Love",
+   "category": "relax",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Love/icecast.audio"
+  },
+  {
+   "id": "fm100_covers",
+   "name": "100fm Каверы",
+   "category": "hits",
+   "stream": "https://gb25.streamgates.net/radios-audio/100Covers/icecast.audio"
+  }
+ ],
+ "categories": {
+  "own": "Наша станция",
+  "ru": "На русском",
+  "hits": "Хиты",
+  "news": "Новости и разговор",
+  "regional": "Региональные",
+  "electronic": "Электроника",
+  "rock": "Рок",
+  "nostalgia": "Ностальгия",
+  "relax": "Для отдыха",
+  "classic_jazz": "Классика и джаз"
+ },
+ "house_ads": [
+  {
+   "text": {
+    "ru": "Здесь может быть ваша реклама — пишите нам",
+    "en": "Your ad could be here — contact us",
+    "he": "כאן יכולה להיות הפרסומת שלכם — צרו קשר"
+   },
+   "link": "https://musicboxbeats.life/"
+  }
+ ]
+}

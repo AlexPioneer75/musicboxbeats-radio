@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart' show MobileAds;
 
 /// AdMob работает только на Android (и iOS). На Windows — свои баннеры.
 class AdsService {

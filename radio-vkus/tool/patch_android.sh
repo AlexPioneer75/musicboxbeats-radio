@@ -35,5 +35,30 @@ cat > android/app/proguard-rules.pro <<'PRO'
 -dontwarn androidx.work.**
 PRO
 
+# 6) Постоянная подпись APK. Раньше каждая сборка подписывалась новым случайным
+#    ключом — и обновление поверх старой версии не ставилось.
+#    ВНИМАНИЕ: это ТЕСТОВЫЙ ключ (лежит в открытом репозитории).
+#    Для Google Play сделаем отдельный секретный ключ.
+cp tool/signing/test-release.jks android/app/vkus-test.jks
+python3 - <<'PY'
+p = "android/app/build.gradle.kts"
+s = open(p, encoding="utf-8").read()
+if 'create("vkusRelease")' not in s:
+    block = """    signingConfigs {
+        create("vkusRelease") {
+            storeFile = file("vkus-test.jks")
+            storePassword = "radiovkus-test"
+            keyAlias = "vkus"
+            keyPassword = "radiovkus-test"
+        }
+    }
+
+    buildTypes {"""
+    s = s.replace("    buildTypes {", block, 1)
+    s = s.replace('signingConfigs.getByName("debug")', 'signingConfigs.getByName("vkusRelease")')
+    open(p, "w", encoding="utf-8").write(s)
+print(open(p, encoding="utf-8").read())
+PY
+
 echo "AndroidManifest.xml готов:"
 cat "$M"

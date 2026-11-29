@@ -31,18 +31,29 @@ jobs:
       - name: Иконка
         run: dart run flutter_launcher_icons
       - name: Сборка APK
-        run: flutter build apk --release
-      - name: Переименование
-        run: cp build/app/outputs/flutter-apk/app-release.apk ../RadioVkus.apk
+        run: flutter build apk --release --split-per-abi
+      - name: Переименование (отдельный лёгкий APK под каждый тип процессора)
+        run: |
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk ../RadioVkus.apk
+          cp build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk ../RadioVkus-old-phones.apk
+          cp build/app/outputs/flutter-apk/app-x86_64-release.apk ../RadioVkus-x86_64.apk
+          ls -la ../*.apk
       - uses: actions/upload-artifact@v4
-        with: { name: RadioVkus-apk, path: RadioVkus.apk }
+        with:
+          name: RadioVkus-apk
+          path: |
+            RadioVkus.apk
+            RadioVkus-old-phones.apk
+            RadioVkus-x86_64.apk
       - name: Публикация в Releases
         uses: softprops/action-gh-release@v2
         with:
           tag_name: radio-vkus-latest
           name: "Радио Вкус (последняя сборка)"
           body: "Автосборка «Радио Вкус»: APK для Android и ZIP для Windows."
-          files: RadioVkus.apk
+          files: |
+            RadioVkus.apk
+            RadioVkus-old-phones.apk
           make_latest: false
 
   android-test:
@@ -68,7 +79,7 @@ jobs:
           target: google_apis
           disable-animations: true
           script: |
-            adb install -r RadioVkus.apk
+            adb install -r RadioVkus-x86_64.apk
             adb logcat -c
             adb shell monkey -p com.radiovkus.radio_vkus -c android.intent.category.LAUNCHER 1
             sleep 30

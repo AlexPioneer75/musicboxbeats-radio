@@ -116,10 +116,14 @@ class _PhoneLayoutState extends State<_PhoneLayout> {
                     : Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(state.s('appTitle'),
-                              maxLines: 1,
-                              style: const TextStyle(
-                                  fontSize: 20, fontWeight: FontWeight.w800)),
+                          FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: AlignmentDirectional.centerStart,
+                            child: Text(state.s('appTitle'),
+                                maxLines: 1,
+                                style: const TextStyle(
+                                    fontSize: 20, fontWeight: FontWeight.w800)),
+                          ),
                           Text(state.s('subtitle'),
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,

@@ -53,7 +53,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: { channel: stable, cache: true }
       - name: Создать папку windows
-        run: flutter create --platforms=windows --org com.radiovkus --project-name radio_vkus .
+        run: flutter create --platforms=windows,android --org com.radiovkus --project-name radio_vkus .
       - name: Название окна
         shell: pwsh
         run: |

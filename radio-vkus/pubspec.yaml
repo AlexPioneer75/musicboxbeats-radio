@@ -21,7 +21,7 @@ dependencies:
   # Открытие ссылок из рекламного баннера
   url_launcher: ^6.3.0
   # Реклама Google AdMob (работает только на Android)
-  google_mobile_ads: ^5.1.0
+  google_mobile_ads: ^9.2.0
 
 dev_dependencies:
   flutter_test:

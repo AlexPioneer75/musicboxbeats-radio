@@ -45,6 +45,46 @@ jobs:
           files: RadioVkus.apk
           make_latest: false
 
+  android-test:
+    name: Проверка запуска на эмуляторе
+    needs: android
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: RadioVkus-apk }
+      - name: Включить KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Запуск на эмуляторе Android 13
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 33
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: |
+            adb install -r RadioVkus.apk
+            adb logcat -c
+            adb shell monkey -p com.radiovkus.radio_vkus -c android.intent.category.LAUNCHER 1
+            sleep 30
+            adb exec-out screencap -p > screen.png
+            adb logcat -d > logcat.txt || true
+      - name: Ошибки из журнала
+        if: always()
+        run: grep -E "FATAL|AndroidRuntime|E flutter|Exception|radio_vkus" logcat.txt | tail -80 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RadioVkus-emulator-test
+          path: |
+            screen.png
+            logcat.txt
+
   windows:
     name: Windows
     runs-on: windows-latest

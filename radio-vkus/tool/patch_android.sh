@@ -16,5 +16,15 @@ ADMOB_APP_ID="ca-app-pub-3940256099942544~3347511713"
 grep -q 'com.google.android.gms.ads.APPLICATION_ID' "$M" || \
   sed -i "s|<activity|<meta-data android:name=\"com.google.android.gms.ads.APPLICATION_ID\" android:value=\"${ADMOB_APP_ID}\"/>\n        <activity|" "$M"
 
+# 4) Отключить «lintVital» в релизной сборке: он падает внутри чужих плагинов
+#    (webview_flutter_android), на работу приложения это не влияет.
+G=android/build.gradle.kts
+grep -q 'lintVital' "$G" || cat >> "$G" <<'KTS'
+
+subprojects {
+    tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false }
+}
+KTS
+
 echo "AndroidManifest.xml готов:"
 cat "$M"

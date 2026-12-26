@@ -1,8 +1,287 @@
 {
  "store": "BRILLANCIA",
  "store_url": "https://marketplace.secondlife.com/stores/208881",
- "updated": "2026-12-26T17:39:19+00:00",
+ "updated": "2026-12-26T21:45:55+00:00",
  "products": [
+  {
+   "id": "28933998",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-01-print/28933998",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 01 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916949/view_large/BRILLANCIA-Riviera-Print-01.jpg?1798315500",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933997",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-01-Black/28933997",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 01. Black",
+   "image": "https://slm-assets.secondlife.com/assets/39916911/view_large/BRILLANCIA-Riviera-Black.jpg?1798315165",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933996",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-02-print/28933996",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 02 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916953/view_large/BRILLANCIA-Riviera-Print-02.jpg?1798315545",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933995",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-02-White/28933995",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 02. White",
+   "image": "https://slm-assets.secondlife.com/assets/39916914/view_large/BRILLANCIA-Riviera-White.jpg?1798315201",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933994",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-03-print/28933994",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 03 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916958/view_large/BRILLANCIA-Riviera-Print-03.jpg?1798315581",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933993",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-03-Ivory/28933993",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 03. Ivory",
+   "image": "https://slm-assets.secondlife.com/assets/39916916/view_large/BRILLANCIA-Riviera-Ivory.jpg?1798315224",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933992",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-04-print/28933992",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 04 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916960/view_large/BRILLANCIA-Riviera-Print-04.jpg?1798315616",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933991",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-05-print/28933991",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 05 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916962/view_large/BRILLANCIA-Riviera-Print-05.jpg?1798315639",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933990",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-06-print/28933990",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 06 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916965/view_large/BRILLANCIA-Riviera-Print-06.jpg?1798315654",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933989",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-07-print/28933989",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 07 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916966/view_large/BRILLANCIA-Riviera-Print-07.jpg?1798315690",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933988",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-08-print/28933988",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 08 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916968/view_large/BRILLANCIA-Riviera-Print-08.jpg?1798315743",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933987",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Dress-RIVIERA-F-09-print/28933987",
+   "title": "*BRILLANCIA* Dress RIVIERA (F) / 09 print",
+   "image": "https://slm-assets.secondlife.com/assets/39916971/view_large/BRILLANCIA-Riviera-Print-09.jpg?1798315780",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933986",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-09-Red/28933986",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 09. Red",
+   "image": "https://slm-assets.secondlife.com/assets/39916917/view_large/BRILLANCIA-Riviera-Red.jpg?1798315238",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933985",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-10-Wine/28933985",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 10. Wine",
+   "image": "https://slm-assets.secondlife.com/assets/39916922/view_large/BRILLANCIA-Riviera-Wine.jpg?1798315274",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933984",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-14-R-Blue/28933984",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 14. R. Blue",
+   "image": "https://slm-assets.secondlife.com/assets/39916923/view_large/BRILLANCIA-Riviera-Royal-Blue.jpg?1798315307",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933983",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-15-Emerald/28933983",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 15. Emerald",
+   "image": "https://slm-assets.secondlife.com/assets/39916926/view_large/BRILLANCIA-Riviera-Emerald.jpg?1798315342",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933982",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-17-Plum/28933982",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 17. Plum",
+   "image": "https://slm-assets.secondlife.com/assets/39916930/view_large/BRILLANCIA-Riviera-Plum.jpg?1798315378",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933981",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-24-B-Pink/28933981",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 24. B. Pink",
+   "image": "https://slm-assets.secondlife.com/assets/39916935/view_large/BRILLANCIA-Riviera-Blush-Pink.jpg?1798315429",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933980",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-25-Champagne/28933980",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / 25. Champagne",
+   "image": "https://slm-assets.secondlife.com/assets/39916943/view_large/BRILLANCIA-Riviera-Champagne.jpg?1798315465",
+   "price": 399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933979",
+   "url": "https://marketplace.secondlife.com/s/BRILLANCIA-Set-RIVIERA-MF-DELUXE-PACK/28933979",
+   "title": "*BRILLANCIA* Set RIVIERA (M&F) / DELUXE PACK /",
+   "image": "https://slm-assets.secondlife.com/assets/39916905/view_large/BRILLANCIA-Riviera-Deluxe-Pack.jpg?1798315119",
+   "price": 1399,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933961",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-DELUXE-PACK/28933961",
+   "title": "*Brillancia -Dress SERENA /DELUXE PACK",
+   "image": "https://slm-assets.secondlife.com/assets/39916721/view_large/BRILLANCIA-Serena-Deluxe-Pack.jpg?1798313425",
+   "price": 1349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933960",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-25-Champagne/28933960",
+   "title": "*Brillancia -Dress SERENA /25. Champagne",
+   "image": "https://slm-assets.secondlife.com/assets/39916853/view_large/BRILLANCIA-Serena-Gold-Champagne.jpg?1798314433",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933959",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-24-B-Pink/28933959",
+   "title": "*Brillancia -Dress SERENA /24. B. Pink",
+   "image": "https://slm-assets.secondlife.com/assets/39916847/view_large/BRILLANCIA-Serena-Gold-Blush-Pink.jpg?1798314362",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933958",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-17-Plum/28933958",
+   "title": "*Brillancia -Dress SERENA /17. Plum",
+   "image": "https://slm-assets.secondlife.com/assets/39916842/view_large/BRILLANCIA-Serena-Gold-Plum.jpg?1798314287",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933957",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-15-Emerald/28933957",
+   "title": "*Brillancia -Dress SERENA /15. Emerald",
+   "image": "https://slm-assets.secondlife.com/assets/39916833/view_large/BRILLANCIA-Serena-Gold-Emerald.jpg?1798314211",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933956",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-14-R-Blue/28933956",
+   "title": "*Brillancia -Dress SERENA /14. R. Blue",
+   "image": "https://slm-assets.secondlife.com/assets/39916822/view_large/BRILLANCIA-Serena-Gold-Royal-Blue.jpg?1798314140",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933955",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-10-Wine/28933955",
+   "title": "*Brillancia -Dress SERENA /10. Wine",
+   "image": "https://slm-assets.secondlife.com/assets/39916820/view_large/BRILLANCIA-Serena-Gold-Wine.jpg?1798314115",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933954",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-09-Red/28933954",
+   "title": "*Brillancia -Dress SERENA /09. Red",
+   "image": "https://slm-assets.secondlife.com/assets/39916817/view_large/BRILLANCIA-Serena-Gold-Red.jpg?1798314087",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933953",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-03-Ivory/28933953",
+   "title": "*Brillancia -Dress SERENA /03. Ivory",
+   "image": "https://slm-assets.secondlife.com/assets/39916814/view_large/BRILLANCIA-Serena-Gold-Ivory.jpg?1798314019",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933952",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-02-White/28933952",
+   "title": "*Brillancia -Dress SERENA /02. White",
+   "image": "https://slm-assets.secondlife.com/assets/39916808/view_large/BRILLANCIA-Serena-Gold-White.jpg?1798313989",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
+  {
+   "id": "28933951",
+   "url": "https://marketplace.secondlife.com/s/Brillancia-Dress-SERENA-01-Black/28933951",
+   "title": "*Brillancia -Dress SERENA /01. Black",
+   "image": "https://slm-assets.secondlife.com/assets/39916800/view_large/BRILLANCIA-Serena-Gold-Black.jpg?1798313922",
+   "price": 349,
+   "demo": false,
+   "first_seen": "2026-12-26T21:45:55+00:00"
+  },
   {
    "id": "28933949",
    "url": "https://marketplace.secondlife.com/s/Brillancia-Neve-duo-Angora-Set-25-Champagne/28933949",
@@ -110,303 +389,6 @@
    "price": 1349,
    "demo": false,
    "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933935",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-25-Champagne/28933935",
-   "title": "**Brillancia- Vesper set/ 25. Champagne",
-   "image": "https://slm-assets.secondlife.com/assets/39910383/view_large/BRILLANCIA-VESPER-Wide-Champagne.jpg?1798225384",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933931",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-17-Plum/28933931",
-   "title": "**Brillancia- Vesper set/ 17. Plum",
-   "image": "https://slm-assets.secondlife.com/assets/39910381/view_large/BRILLANCIA-VESPER-Wide-Plum.jpg?1798225361",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933930",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-24-B-Pink/28933930",
-   "title": "**Brillancia- Vesper set/ 24. B. Pink",
-   "image": "https://slm-assets.secondlife.com/assets/39910380/view_large/BRILLANCIA-VESPER-Wide-B-Pink.jpg?1798225347",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933929",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-15-Emerald/28933929",
-   "title": "**Brillancia- Vesper set/ 15. Emerald",
-   "image": "https://slm-assets.secondlife.com/assets/39910373/view_large/BRILLANCIA-VESPER-Wide-Emerald.jpg?1798225318",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933928",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-14-R-Blue/28933928",
-   "title": "**Brillancia- Vesper set/ 14. R. Blue",
-   "image": "https://slm-assets.secondlife.com/assets/39910372/view_large/BRILLANCIA-VESPER-Wide-Royal-Blue.jpg?1798225295",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933927",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-11Burgundy/28933927",
-   "title": "**Brillancia- Vesper set/ 11.Burgundy",
-   "image": "https://slm-assets.secondlife.com/assets/39910371/view_large/BRILLANCIA-VESPER-Wide-Burgundy.jpg?1798225280",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933926",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-09-Red/28933926",
-   "title": "**Brillancia- Vesper set/ 09. Red",
-   "image": "https://slm-assets.secondlife.com/assets/39910368/view_large/BRILLANCIA-VESPER-Wide-Red.jpg?1798225256",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933925",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-03-Ivory/28933925",
-   "title": "**Brillancia- Vesper set/ 03. Ivory",
-   "image": "https://slm-assets.secondlife.com/assets/39910367/view_large/BRILLANCIA-VESPER-Wide-Ivory.jpg?1798225233",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933924",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-02-White/28933924",
-   "title": "**Brillancia- Vesper set/ 02. White",
-   "image": "https://slm-assets.secondlife.com/assets/39910366/view_large/BRILLANCIA-VESPER-Wide-White.jpg?1798225218",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28933923",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Vesper-set-01-Black/28933923",
-   "title": "**Brillancia- Vesper set/ 01. Black",
-   "image": "https://slm-assets.secondlife.com/assets/39910354/view_large/BRILLANCIA-VESPER-Wide-Black.jpg?1798225116",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-12-26T01:08:43+00:00"
-  },
-  {
-   "id": "28802356",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-red/28802356",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /red",
-   "image": "https://slm-assets.secondlife.com/assets/39491899/view_large/photo_5_2026-10-23_12-29-10.jpg?1792733698",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802355",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-purple/28802355",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /purple",
-   "image": "https://slm-assets.secondlife.com/assets/39491903/view_large/photo_1_2026-10-23_12-29-10.jpg?1792733777",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802354",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-pink/28802354",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /pink",
-   "image": "https://slm-assets.secondlife.com/assets/39491905/view_large/photo_3_2026-10-23_12-29-10.jpg?1792733848",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802353",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-green/28802353",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /green",
-   "image": "https://slm-assets.secondlife.com/assets/39491911/view_large/photo_8_2026-10-23_12-29-10.jpg?1792733973",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802352",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-DELUXE-PACK/28802352",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /DELUXE PACK/",
-   "image": "https://slm-assets.secondlife.com/assets/39491884/view_large/photo_2026-10-23_12-15-10.jpg?1792733191",
-   "price": 1399,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802351",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-brown/28802351",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /brown",
-   "image": "https://slm-assets.secondlife.com/assets/39491916/view_large/photo_7_2026-10-23_12-29-10.jpg?1792734035",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802350",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-blue/28802350",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /blue",
-   "image": "https://slm-assets.secondlife.com/assets/39491918/view_large/photo_6_2026-10-23_12-29-10.jpg?1792734119",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802349",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-black/28802349",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /black",
-   "image": "https://slm-assets.secondlife.com/assets/39491930/view_large/photo_5_2026-10-23_12-29-10.jpg?1792734272",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802348",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v3-beige/28802348",
-   "title": "*Brillancia -Set  Lion & Lioness v.3 /beige",
-   "image": "https://slm-assets.secondlife.com/assets/39491933/view_large/photo_9_2026-10-23_12-29-10.jpg?1792734323",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802347",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-white/28802347",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /white",
-   "image": "https://slm-assets.secondlife.com/assets/39491938/view_large/photo_5_2026-10-23_12-29-04.jpg?1792734461",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802346",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-red/28802346",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /red",
-   "image": "https://slm-assets.secondlife.com/assets/39491939/view_large/photo_8_2026-10-23_12-29-04.jpg?1792734513",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802345",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-purple/28802345",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /purple",
-   "image": "https://slm-assets.secondlife.com/assets/39491941/view_large/photo_7_2026-10-23_12-29-04.jpg?1792734561",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802344",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-pink/28802344",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /pink",
-   "image": "https://slm-assets.secondlife.com/assets/39491946/view_large/photo_4_2026-10-23_12-29-04.jpg?1792734656",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802343",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-green/28802343",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /green",
-   "image": "https://slm-assets.secondlife.com/assets/39491951/view_large/photo_3_2026-10-23_12-29-04.jpg?1792734738",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802341",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-DELUXE-PACK/28802341",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /DELUXE PACK/",
-   "image": "https://slm-assets.secondlife.com/assets/39491881/view_large/photo_2026-10-23_12-15-07.jpg?1792733146",
-   "price": 1399,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802340",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-brown/28802340",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /brown",
-   "image": "https://slm-assets.secondlife.com/assets/39491957/view_large/photo_9_2026-10-23_12-29-04.jpg?1792734810",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802339",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-blue/28802339",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /blue",
-   "image": "https://slm-assets.secondlife.com/assets/39491962/view_large/photo_1_2026-10-23_12-29-04.jpg?1792734872",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802338",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-black/28802338",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /black",
-   "image": "https://slm-assets.secondlife.com/assets/39491970/view_large/photo_6_2026-10-23_12-29-04.jpg?1792734924",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802337",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v2-beige/28802337",
-   "title": "*Brillancia -Set  Lion & Lioness v.2 /beige",
-   "image": "https://slm-assets.secondlife.com/assets/39491972/view_large/photo_2_2026-10-23_12-29-04.jpg?1792734973",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802336",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v1-white/28802336",
-   "title": "*Brillancia -Set  Lion & Lioness v.1 /white",
-   "image": "https://slm-assets.secondlife.com/assets/39491976/view_large/photo_9_2026-10-23_12-28-37.jpg?1792735024",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802335",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v1-red/28802335",
-   "title": "*Brillancia -Set  Lion & Lioness v.1 /red",
-   "image": "https://slm-assets.secondlife.com/assets/39491980/view_large/photo_8_2026-10-23_12-28-37.jpg?1792735079",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802334",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v1-purple/28802334",
-   "title": "*Brillancia -Set  Lion & Lioness v.1 /purple",
-   "image": "https://slm-assets.secondlife.com/assets/39491990/view_large/photo_7_2026-10-23_12-28-37.jpg?1792735180",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
-  },
-  {
-   "id": "28802333",
-   "url": "https://marketplace.secondlife.com/s/Brillancia-Set-Lion-Lioness-v1-pink/28802333",
-   "title": "*Brillancia -Set  Lion & Lioness v.1 /pink",
-   "image": "https://slm-assets.secondlife.com/assets/39491998/view_large/photo_6_2026-10-23_12-28-37.jpg?1792735307",
-   "price": 349,
-   "demo": false,
-   "first_seen": "2026-11-27T13:49:12+00:00"
   }
  ]
 }
